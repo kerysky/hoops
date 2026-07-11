@@ -1,0 +1,16 @@
+while task.wait() do
+
+
+
+
+local args = {
+    true,
+    false
+}
+
+game:GetService("ReplicatedStorage").Remotes.HoopScored:FireServer(unpack(args))
+
+
+
+
+end
